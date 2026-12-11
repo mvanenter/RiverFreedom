@@ -8,7 +8,7 @@ Melanie van Enter · December 2026
 
 ## Interactive web application
 
-[Open RiverFreedom web app](https://mvanenter.github.io/RiverFreedom/) (requires GitHub Pages deployment). Explore basin comparisons, all 542 restoration scenarios, and a connectivity simulator. The optional viewer supports local WGS84 GeoJSON layers.
+[Open RiverFreedom web app](https://mvanenter.github.io/RiverFreedom/) Explore basin comparisons, all 542 restoration scenarios, and a connectivity simulator. The optional viewer supports local WGS84 GeoJSON layers.
 
 [Web app documentation and GIS export instructions](docs/WEB_APP.md) · [Application source](index.html)
 

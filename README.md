@@ -4,7 +4,7 @@
 
 Melanie van Enter · December 2026
 
-![Final A2 landscape poster](RiverFreedom_GitHub/RiverFreedom/assets/poster.webp)
+![Final A2 landscape poster](assets/poster.webp)
 
 ## Research question
 How does river connectivity vary across major drainage basins, and where could restoring passage yield the greatest structural connectivity gains in the Danube?
@@ -24,12 +24,12 @@ The Danube model comprised 42,994 reaches and 197,883.76 km of river. Of 619 rec
 The 2019 CSI and the structural DCI are distinct metrics and use different river populations. Rankings are hypothetical structural gains, not recommendations for dam removal. Minor rounding differences in the poster are documented in the results files.
 
 ## Repository guide
-- [Detailed construction walkthrough](RiverFreedom_GitHub/RiverFreedom/docs/ARCGIS_WORKFLOW.md)
-- [Methodology and rationale](RiverFreedom_GitHub/RiverFreedom/docs/METHODOLOGY.md)
-- [Data and citations](RiverFreedom_GitHub/RiverFreedom/docs/DATA.md)
-- [Limitations and validation](RiverFreedom_GitHub/RiverFreedom/docs/LIMITATIONS.md)
-- [Scripts and run instructions](RiverFreedom_GitHub/RiverFreedom/scripts/README.md)
-- [Reported results](RiverFreedom_GitHub/RiverFreedom/results/)
+- [Detailed construction walkthrough](docs/ARCGIS_WORKFLOW.md)
+- [Methodology and rationale](docs/METHODOLOGY.md)
+- [Data and citations](docs/DATA.md)
+- [Limitations and validation](docs/LIMITATIONS.md)
+- [Scripts and run instructions](scripts/README.md)
+- [Reported results](results/)
 
 ## Reproduce
 ArcGIS Pro 3.5.3 Basic, ArcPy and NetworkX 3.4.2 were used locally. Download source datasets separately; prepare inputs using the walkthrough, then execute the scripts using the ArcGIS Pro Python environment. Scripts are consolidated reconstructions of the interactive workflow, not a verbatim execution history. The original data were not supplied to the repository, so full reproduction requires local inputs. Synthetic graph tests can be run independently.

@@ -1,0 +1,13 @@
+# Local GIS datasets and generated workspaces
+*.gdb/
+*.aprx
+*.lock
+*.sde
+*.ags
+Raw_Data/
+raw_data/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/

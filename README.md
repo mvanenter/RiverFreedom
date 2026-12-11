@@ -6,6 +6,12 @@ Melanie van Enter · December 2026
 
 ![Final A2 landscape poster](assets/poster.webp)
 
+## Interactive web application
+
+[Open RiverFreedom web app](https://mvanenter.github.io/RiverFreedom/) (requires GitHub Pages deployment). Explore basin comparisons, all 542 restoration scenarios, and a connectivity simulator. The optional viewer supports local WGS84 GeoJSON layers.
+
+[Web app documentation and GIS export instructions](docs/WEB_APP.md) · [Application source](index.html)
+
 ## Research question
 How does river connectivity vary across major drainage basins, and where could restoring passage yield the greatest structural connectivity gains in the Danube?
 

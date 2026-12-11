@@ -4,7 +4,7 @@
 
 Melanie van Enter · December 2026
 
-![Final A2 landscape poster](assets/poster.webp?v=26c7d10a)
+[![Final A2 landscape poster](assets/poster-final-2026.webp)](assets/poster-final-2026.webp)
 
 ## Interactive web application
 
